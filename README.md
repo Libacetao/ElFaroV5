@@ -1,7 +1,7 @@
 El Faro
 Sitio web de noticias con tres secciones: Inicio, Deportes y Negocios. Cada sección tiene su propia página y tres noticias con su detalle.
 
-Proyecto académico desarrollado de forma individual para [completar: nombre de la asignatura y de la institución].
+Proyecto académico desarrollado de forma individual para Instituto Aiep.
 
 Funcionalidades
 Reloj en vivo: muestra la fecha y la hora actualizadas cada segundo.
